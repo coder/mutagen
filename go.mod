@@ -1,6 +1,6 @@
 module github.com/mutagen-io/mutagen
 
-go 1.22.0
+go 1.25.0
 
 require (
 	github.com/Microsoft/go-winio v0.6.2
@@ -21,7 +21,7 @@ require (
 	github.com/zeebo/xxh3 v1.0.2
 	golang.org/x/net v0.35.0
 	golang.org/x/sys v0.30.0
-	golang.org/x/text v0.22.0
+	golang.org/x/text v0.39.0
 	google.golang.org/grpc v1.67.1
 	google.golang.org/grpc/cmd/protoc-gen-go-grpc v1.5.1
 	google.golang.org/protobuf v1.35.1
